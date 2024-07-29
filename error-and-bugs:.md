@@ -69,3 +69,17 @@ Then, update your scripts section in package.json to use cross-env:
 }
 ```
 #### 3. "React must be in scope when using JSX" Error
+
+#### 4. ./src/App.js
+  Line 17:5:   'React' must be in scope when using JSX  react/react-in-jsx-scope
+Compiled with warnings.
+
+./src/App.js
+  Line 1:24:  'Navigation' is defined but never used  no-unused-vars
+
+./src/state/index.js
+  Line 2:8:    'React' is defined but never used                        no-unused-vars
+  Line 40:57:  Expected to return a value at the end of arrow function  array-callback-return
+
+Search for the keywords to learn more about each warning.
+To ignore, add // eslint-disable-next-line to the line before.
