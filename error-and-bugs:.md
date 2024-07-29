@@ -1,4 +1,4 @@
-#### Showing deprecated babel version in node modules:
+#### 1. Showing deprecated babel version in node modules:
 
 {  opensslErrorStack: [ 'error:03000086:digital envelope routines::initialization error' ], 
 
@@ -39,4 +39,32 @@ npm install
 ```
 nvm install --lts
 nvm use --lts
+```
+#### 2. error: 
+ NODE_OPTIONS=--openssl-legacy-provider react-scripts start
+
+'NODE_OPTIONS' is not recognized as an internal or external command,
+operable program or batch file. when we apply : "scripts": {
+  "start": "NODE_OPTIONS=--openssl-legacy-provider react-scripts start",
+  "build": "NODE_OPTIONS=--openssl-legacy-provider react-scripts build",
+  "test": "NODE_OPTIONS=--openssl-legacy-provider react-scripts test"
+}
+
+solutions:
+
+Modify package.json for Cross-Platform Compatibility:
+Use the cross-env package to set environment variables in a way that works on both Unix and Windows systems.
+
+First, install cross-env:
+```
+npm install cross-env --save-dev
+```
+Then, update your scripts section in package.json to use cross-env:
+
+```
+"scripts": {
+  "start": "cross-env NODE_OPTIONS=--openssl-legacy-provider react-scripts start",
+  "build": "cross-env NODE_OPTIONS=--openssl-legacy-provider react-scripts build",
+  "test": "cross-env NODE_OPTIONS=--openssl-legacy-provider react-scripts test"
+}
 ```
