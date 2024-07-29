@@ -50,7 +50,7 @@ operable program or batch file. when we apply : "scripts": {
   "test": "NODE_OPTIONS=--openssl-legacy-provider react-scripts test"
 }
 
-solutions:
+#### Solutions:
 
 Modify package.json for Cross-Platform Compatibility:
 Use the cross-env package to set environment variables in a way that works on both Unix and Windows systems.
