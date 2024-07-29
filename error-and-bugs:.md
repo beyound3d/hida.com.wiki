@@ -68,3 +68,4 @@ Then, update your scripts section in package.json to use cross-env:
   "test": "cross-env NODE_OPTIONS=--openssl-legacy-provider react-scripts test"
 }
 ```
+#### 3. "React must be in scope when using JSX" Error
