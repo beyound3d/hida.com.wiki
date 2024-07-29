@@ -25,7 +25,8 @@ Modify the scripts section in your package.json to include the environment varia
 and Update Dependencies:
 Ensure that all your project dependencies are updated, especially webpack and babel-loader.
 
-```npm update webpack babel-loader
+```
+npm update webpack babel-loader
 ```
 
 also we did
