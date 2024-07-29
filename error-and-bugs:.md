@@ -35,3 +35,8 @@ also we did
 rm -rf node_modules
 npm install
 ```
+
+```
+nvm install --lts
+nvm use --lts
+```
